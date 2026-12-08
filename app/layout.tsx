@@ -1,10 +1,11 @@
 import "@/styles/globals.css";
 
 import Head from "next/head";
-import { SpeedInsights } from '@vercel/speed-insights/next';
 
 import Navbar from "@/components/overall/Navbar";
 import Footer from "@/components/overall/Footer";
+import { Analytics } from "@/components/overall/Analytics";
+import { Glitchtip } from "@/components/overall/Glitchtip";
 
 import { Montserrat } from "next/font/google";
 const montserrat = Montserrat({ subsets: ["latin"] });
@@ -41,7 +42,8 @@ export default function RootLayout({
         <Navbar />
         {children}
         <Footer />
-        <SpeedInsights />
+        <Analytics />
+        <Glitchtip />
       </body>
     </html>
   );
